@@ -1,0 +1,7 @@
+tunnel: <XXXXXXXXXXX>
+credentials-file: /root/.cloudflared/<XXXXXXXXX>.json
+
+ingress:
+  - hostname: <domain_name>
+    service: http://localhost:8080
+  - service: http_status:404
